@@ -141,3 +141,11 @@ class LinkedList:
 
     def revers_list(self):
         pass
+
+    def find_middle(self):
+        fast = self.head
+        slow = self.head
+        while fast and fast.next:
+            slow = slow.next
+            fast = fast.next.next
+        return slow
