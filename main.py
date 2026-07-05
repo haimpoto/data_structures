@@ -65,3 +65,17 @@ plt.imshow(paint_a_stain(matrix,14,11,8), cmap=cmap, vmin=0, vmax=8)
 plt.imshow(matrix, cmap=cmap, vmin=0, vmax=8)
 plt.axis('off')
 plt.show()
+
+
+def qwert(sntence: str) -> bool:
+    lst = []
+    dict = {"(": ")", "{": "}, "[": "]"}
+    for char in srting:
+        if char == in dict:
+            lst.append(char)
+        elif char == dict.valeus():
+            if dict[lst[-1]] == char
+                lst.pop
+            else:
+                return False
+    return not lst

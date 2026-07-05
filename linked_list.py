@@ -140,7 +140,14 @@ class LinkedList:
         return new_linked_list
 
     def revers_list(self):
-        pass
+        temp = self.head
+        prev = None
+        while temp:
+            n = temp.next
+            temp.next = prev
+            prev = temp
+            temp = n
+        return prev
 
     def find_middle(self):
         fast = self.head
